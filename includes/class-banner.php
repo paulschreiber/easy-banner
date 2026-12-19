@@ -39,7 +39,7 @@ class Banner {
 	 * @return boolean
 	 */
 	public static function is_enabled() {
-		return 1 === absint( get_option( 'easy_banner_enabled' ) ) && self::title();
+		return 1 === absint( get_option( 'easy_banner_enabled' ) ) && '' !== (string) self::title();
 	}
 
 	/**
