@@ -44,8 +44,10 @@ class Banner_Settings extends Settings {
 	 * Add Banner submenu page.
 	 */
 	public static function register_menu() {
+		$title = __( 'Easy Banner', 'easy-banner' );
+
 		// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- CAPABILITY is a constant.
-		add_options_page( __( 'Easy Banner', 'easy-banner' ), __( 'Easy Banner', 'easy-banner' ), static::CAPABILITY, 'easy-banner', [ get_called_class(), 'page' ] );
+		add_options_page( $title, $title, static::CAPABILITY, 'easy-banner', [ get_called_class(), 'page' ] );
 	}
 
 	/**
