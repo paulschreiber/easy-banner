@@ -5,6 +5,8 @@
  * @package EasyBanner
  */
 
+defined( 'ABSPATH' ) || exit;
+
 ?>
 
 <?php if ( \EasyBanner\Banner::is_enabled() ) : ?>

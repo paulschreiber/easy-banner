@@ -8,6 +8,8 @@
 
 namespace EasyBanner;
 
+defined( 'ABSPATH' ) || exit;
+
 /**
  * Easy Banner class.
  *
