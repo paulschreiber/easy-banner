@@ -52,6 +52,7 @@ class Banner_Settings extends Settings {
 				'type'        => 'text',
 				'placeholder' => 'Don’t Forget',
 				'label_for'   => 'easy_banner_title',
+				'args'        => [ 'sanitize_callback' => 'sanitize_text_field' ],
 			],
 			[
 				'uid'         => 'easy_banner_description',
