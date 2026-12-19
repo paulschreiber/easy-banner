@@ -11,7 +11,7 @@ namespace EasyBanner;
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Banner class.
+ * Banner settings class.
  *
  * Implements the Banner settings page.
  */
