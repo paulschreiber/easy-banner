@@ -9,7 +9,7 @@
 namespace EasyBanner;
 
 /**
- * Banner class.
+ * Banner settings class.
  *
  * Implements the Banner settings page.
  */
