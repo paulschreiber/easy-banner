@@ -1,7 +1,7 @@
 # Easy Banner
 
-Author URI: https://paulschreiber.com/
-Plugin URI: https://github.com/paulschreiber/easy-banner
+**Author URI**: https://paulschreiber.com/ \
+**Plugin URI**: https://github.com/paulschreiber/easy-banner \
 **Contributors:** paulschreiber \
 **Tags:** banner \
 **Requires PHP:** 7.4 \
@@ -31,7 +31,6 @@ It generates markup like this:
       </div>
     </section>
 
-
 ## Installation
 
 1. Upload the plugin to the `/wp-content/plugins/` directory and unzip it.
@@ -43,18 +42,17 @@ It generates markup like this:
 
 ### 1.1
 
-* Fix: editors can now save the banner settings.
-* Fix: the banner is shown every time the theme calls `wp_body_open()`, not just the first.
-* Fix: the banner title is sanitized when saved.
-* Fix: the settings page uses standard WordPress markup, and the "Enabled" field has a proper label.
-* Fix: the banner markup no longer includes an empty description element.
-* Fix: the plugin files exit when requested directly.
-* Add: the admin screen is translatable.
-* Add: `Requires PHP` and `Requires at least` in the plugin header.
-* Docs: the readme notes that the theme must call `wp_body_open()`.
-* Refactor: hooks are registered on `plugins_loaded`, unused settings field types are removed, and `Banner::is_enabled()` returns a boolean.
+- Fix: editors can now save the banner settings.
+- Fix: the banner is shown every time the theme calls `wp_body_open()`, not just the first.
+- Fix: the banner title is sanitized when saved.
+- Fix: the settings page uses standard WordPress markup, and the "Enabled" field has a proper label.
+- Fix: the banner markup no longer includes an empty description element.
+- Fix: the plugin files exit when requested directly.
+- Add: the admin screen is translatable.
+- Add: `Requires PHP` and `Requires at least` in the plugin header.
+- Docs: the readme notes that the theme must call `wp_body_open()`.
+- Refactor: hooks are registered on `plugins_loaded`, unused settings field types are removed, and `Banner::is_enabled()` returns a boolean.
 
 ### 1.0
 
-* Initial release.
-
+- Initial release.
