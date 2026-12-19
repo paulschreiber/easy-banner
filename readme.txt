@@ -6,7 +6,7 @@ Tags: banner
 Requires PHP: 7.4
 Requires at least: 6.3
 Tested up to: 7.2
-Stable tag: 1.0
+Stable tag: 1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,6 +39,18 @@ It generates markup like this:
 1. Style the banner with CSS.
 
 == Changelog ==
+
+= 1.1 =
+* Fix: editors can now save the banner settings.
+* Fix: the banner is shown every time the theme calls `wp_body_open()`, not just the first.
+* Fix: the banner title is sanitized when saved.
+* Fix: the settings page uses standard WordPress markup, and the "Enabled" field has a proper label.
+* Fix: the banner markup no longer includes an empty description element.
+* Fix: the plugin files exit when requested directly.
+* Add: the admin screen is translatable.
+* Add: `Requires PHP` and `Requires at least` in the plugin header.
+* Docs: the readme notes that the theme must call `wp_body_open()`.
+* Refactor: hooks are registered on `plugins_loaded`, unused settings field types are removed, and `Banner::is_enabled()` returns a boolean.
 
 = 1.0 =
 * Initial release.

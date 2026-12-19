@@ -12,7 +12,7 @@
  * Text Domain:       easy-banner
  * Description:       Simple banner plugin.
  * Author:            Paul Schreiber
- * Version:           1.0
+ * Version:           1.1
  * Requires PHP:      7.4
  * Requires at least: 6.3
  * License:           GPL-2.0-or-later
