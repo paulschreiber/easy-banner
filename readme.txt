@@ -16,6 +16,8 @@ Plugin for creating and displaying a simple banner.
 
 This plugin adds the ability to show a banner at the top of your page. You must style the banner yourself.
 
+Your theme must call `wp_body_open()` right after the opening `<body>` tag (most current themes do). If it doesn't, the banner won't appear.
+
 It generates markup like this:
 
     <section class="easy-banner">
