@@ -17,7 +17,6 @@ defined( 'ABSPATH' ) || exit;
  */
 class Banner_Settings extends Settings {
 
-	const PAGE_TITLE  = 'Easy Banner';
 	const FIELD_GROUP = 'banner_fields';
 	const CAPABILITY  = 'edit_pages';
 
@@ -46,7 +45,7 @@ class Banner_Settings extends Settings {
 	 */
 	public static function register_menu() {
 		// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- CAPABILITY is a constant.
-		add_options_page( 'Easy Banner', 'Easy Banner', static::CAPABILITY, 'easy-banner', [ get_called_class(), 'page' ] );
+		add_options_page( __( 'Easy Banner', 'easy-banner' ), __( 'Easy Banner', 'easy-banner' ), static::CAPABILITY, 'easy-banner', [ get_called_class(), 'page' ] );
 	}
 
 	/**
@@ -63,7 +62,7 @@ class Banner_Settings extends Settings {
 		$fields = [
 			[
 				'uid'       => 'easy_banner_enabled',
-				'label'     => 'Enabled',
+				'label'     => __( 'Enabled', 'easy-banner' ),
 				'section'   => 'banner_section',
 				'type'      => 'checkbox',
 				'value'     => 1,
@@ -72,25 +71,25 @@ class Banner_Settings extends Settings {
 			],
 			[
 				'uid'         => 'easy_banner_title',
-				'label'       => 'Title',
+				'label'       => __( 'Title', 'easy-banner' ),
 				'section'     => 'banner_section',
 				'type'        => 'text',
-				'placeholder' => 'Don’t Forget',
+				'placeholder' => __( 'Don’t Forget', 'easy-banner' ),
 				'label_for'   => 'easy_banner_title',
 				'args'        => [ 'sanitize_callback' => 'sanitize_text_field' ],
 			],
 			[
 				'uid'         => 'easy_banner_description',
-				'label'       => 'Description',
+				'label'       => __( 'Description', 'easy-banner' ),
 				'section'     => 'banner_section',
 				'type'        => 'text',
-				'placeholder' => 'Lorem ipsum…',
+				'placeholder' => __( 'Lorem ipsum…', 'easy-banner' ),
 				'label_for'   => 'easy_banner_description',
 				'args'        => [ 'sanitize_callback' => 'sanitize_text_field' ],
 			],
 			[
 				'uid'         => 'easy_banner_link',
-				'label'       => 'Link',
+				'label'       => __( 'Link', 'easy-banner' ),
 				'section'     => 'banner_section',
 				'type'        => 'url',
 				'placeholder' => 'https://www.example.com/',
@@ -99,10 +98,10 @@ class Banner_Settings extends Settings {
 			],
 			[
 				'uid'         => 'easy_banner_link_text',
-				'label'       => 'Link Text',
+				'label'       => __( 'Link Text', 'easy-banner' ),
 				'section'     => 'banner_section',
 				'type'        => 'text',
-				'placeholder' => 'Read Me',
+				'placeholder' => __( 'Read Me', 'easy-banner' ),
 				'label_for'   => 'easy_banner_link_text',
 				'args'        => [ 'sanitize_callback' => 'sanitize_text_field' ],
 			],

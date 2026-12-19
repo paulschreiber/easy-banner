@@ -9,6 +9,7 @@
  *
  * @wordpress-plugin
  * Plugin Name:       Easy Banner
+ * Text Domain:       easy-banner
  * Description:       Simple banner plugin.
  * Author:            Paul Schreiber
  * Version:           1.0
