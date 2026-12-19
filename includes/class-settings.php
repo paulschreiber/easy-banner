@@ -80,14 +80,16 @@ class Settings {
 	 */
 	public static function page() {
 		?>
-		<form method="post" action="options.php">
+		<div class="wrap">
 			<h1><?php echo esc_html( static::PAGE_TITLE ); ?></h1>
-			<?php
-				settings_fields( static::FIELD_GROUP );
-				do_settings_sections( static::FIELD_GROUP );
-				submit_button();
-			?>
-		</form>
+			<form method="post" action="options.php">
+				<?php
+					settings_fields( static::FIELD_GROUP );
+					do_settings_sections( static::FIELD_GROUP );
+					submit_button();
+				?>
+			</form>
+		</div>
 		<?php
 	}
 }
