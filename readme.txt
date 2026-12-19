@@ -3,9 +3,9 @@ Author URI: https://paulschreiber.com/
 Plugin URI: https://github.com/paulschreiber/easy-banner
 Contributors: paulschreiber
 Tags: banner
-Requires PHP: 7.3
-Requires at least: 5.5
-Tested up to: 5.5
+Requires PHP: 7.4
+Requires at least: 6.3
+Tested up to: 7.2
 Stable tag: 1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
