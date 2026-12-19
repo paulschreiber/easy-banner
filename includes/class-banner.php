@@ -30,7 +30,7 @@ class Banner {
 			return;
 		}
 
-		require_once dirname( __DIR__ ) . '/template-banner.php';
+		load_template( dirname( __DIR__ ) . '/template-banner.php', false );
 	}
 
 	/**
