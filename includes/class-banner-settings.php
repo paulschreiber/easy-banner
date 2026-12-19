@@ -19,12 +19,34 @@ class Banner_Settings extends Settings {
 
 	const PAGE_TITLE  = 'Easy Banner';
 	const FIELD_GROUP = 'banner_fields';
+	const CAPABILITY  = 'edit_pages';
+
+	/**
+	 * Set up actions.
+	 */
+	public static function hooks() {
+		parent::hooks();
+		add_filter( 'option_page_capability_' . static::FIELD_GROUP, [ get_called_class(), 'capability' ] );
+	}
+
+	/**
+	 * The capability needed to save the Banner settings.
+	 *
+	 * WordPress requires manage_options by default, which would stop
+	 * the users who can open the page from saving it.
+	 *
+	 * @return string
+	 */
+	public static function capability() {
+		return static::CAPABILITY;
+	}
 
 	/**
 	 * Add Banner submenu page.
 	 */
 	public static function register_menu() {
-		add_options_page( 'Easy Banner', 'Easy Banner', 'manage_options', 'easy-banner', [ get_called_class(), 'page' ] );
+		// phpcs:ignore WordPress.WP.Capabilities.Undetermined -- CAPABILITY is a constant.
+		add_options_page( 'Easy Banner', 'Easy Banner', static::CAPABILITY, 'easy-banner', [ get_called_class(), 'page' ] );
 	}
 
 	/**
