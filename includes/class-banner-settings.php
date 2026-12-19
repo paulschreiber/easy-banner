@@ -22,7 +22,7 @@ class Banner_Settings extends Settings {
 	 * Add Banner submenu page.
 	 */
 	public static function register_menu() {
-		add_options_page( 'Easy Banner 1', 'Easy Banner', 'edit_pages', 'easy-banner', [ get_called_class(), 'page' ] );
+		add_options_page( 'Easy Banner', 'Easy Banner', 'edit_pages', 'easy-banner', [ get_called_class(), 'page' ] );
 	}
 
 	/**
