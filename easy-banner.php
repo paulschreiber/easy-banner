@@ -14,6 +14,8 @@
  * Version:     1.0
  */
 
+defined( 'ABSPATH' ) || exit;
+
 /*
  * Include classes.
  */
