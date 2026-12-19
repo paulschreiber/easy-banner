@@ -8,10 +8,14 @@
  * @license     GPL-2.0-or-later
  *
  * @wordpress-plugin
- * Plugin Name: Easy Banner
- * Description: Simple banner plugin.
- * Author:      Paul Schreiber
- * Version:     1.0
+ * Plugin Name:       Easy Banner
+ * Description:       Simple banner plugin.
+ * Author:            Paul Schreiber
+ * Version:           1.0
+ * Requires PHP:      7.4
+ * Requires at least: 6.3
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  */
 
 defined( 'ABSPATH' ) || exit;
