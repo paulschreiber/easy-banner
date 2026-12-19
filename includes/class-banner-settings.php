@@ -38,12 +38,13 @@ class Banner_Settings extends Settings {
 
 		$fields = [
 			[
-				'uid'     => 'easy_banner_enabled',
-				'title'   => 'Enabled',
-				'section' => 'banner_section',
-				'type'    => 'checkbox',
-				'value'   => 1,
-				'args'    => [ 'sanitize_callback' => 'absint' ],
+				'uid'       => 'easy_banner_enabled',
+				'label'     => 'Enabled',
+				'section'   => 'banner_section',
+				'type'      => 'checkbox',
+				'value'     => 1,
+				'label_for' => 'easy_banner_enabled',
+				'args'      => [ 'sanitize_callback' => 'absint' ],
 			],
 			[
 				'uid'         => 'easy_banner_title',
