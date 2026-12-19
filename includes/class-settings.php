@@ -29,7 +29,7 @@ class Settings {
 	 * Add and register settings fields.
 	 *
 	 * @param array $fields Settings fields.
-	 * @param array $group Settings group name.
+	 * @param string $group Settings group name.
 	 */
 	public static function configure_fields( $fields, $group ) {
 		if ( ! is_array( $fields ) ) {
