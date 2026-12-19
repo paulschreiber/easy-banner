@@ -87,4 +87,4 @@ class Banner_Settings extends Settings {
 	}
 }
 
-add_action( 'after_setup_theme', [ '\EasyBanner\Banner_Settings', 'hooks' ] );
+add_action( 'plugins_loaded', [ '\EasyBanner\Banner_Settings', 'hooks' ] );
